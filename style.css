@@ -1,0 +1,142 @@
+/* Reset & Base */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  background-color: #fefeff;
+  color: #333;
+  padding: 20px;
+}
+
+header {
+  text-align: center;
+  padding: 30px 10px;
+  background-color: #9ea0e8;
+  color: white;
+  border-radius: 10px;
+  margin-bottom: 30px;
+}
+
+header h1 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+
+main {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  max-width: 800px;
+  margin: auto;
+}
+
+/* Ticket Form */
+.ticket-form {
+  background: #9ea0e8;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+.ticket-form h2 {
+  margin-bottom: 15px;
+  color: #eff5f8;
+}
+
+.ticket-form form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.ticket-form input,
+.ticket-form textarea {
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  font-size: 1rem;
+  resize: vertical;
+}
+
+.ticket-form button {
+  padding: 12px;
+  background-color: #4d4285;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.ticket-form button:hover {
+  background-color: #2e2153;
+}
+
+/* Ticket List */
+.tickets {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+.tickets h2 {
+  margin-bottom: 15px;
+  color: #9ea0e8;
+}
+
+.tickets ul {
+  list-style: none;
+}
+
+.tickets li {
+  margin-bottom: 10px;
+  padding: 10px;
+  border-left: 4px solid #9ea0e8;
+  background: #f9fcff;
+  border-radius: 6px;
+}
+
+/* Assistant (Bottom Right Floating) */
+.assistant {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  z-index: 9999;
+  cursor: move;
+  user-select: none;
+}
+
+.assistant img {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: white;
+  border: 2px solid #9ea0e8;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.bubble {
+  background: white;
+  color: #222;
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  animation: float 3s ease-in-out infinite;
+  white-space: nowrap;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-3px); }
+}
